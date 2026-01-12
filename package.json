@@ -1,8 +1,8 @@
 {
 	"name": "wpgenie",
-	"version": "0.1.0",
-	"description": "Example block scaffolded with Create Block tool.",
-	"author": "The WordPress Contributors",
+	"version": "0.0.1",
+	"description": "온라인서점 알라딘의 OPENAPI를 이용한 도서정보 블럭 플러그인.",
+	"author": "starcube",
 	"license": "GPL-2.0-or-later",
 	"main": "build/index.js",
 	"scripts": {
