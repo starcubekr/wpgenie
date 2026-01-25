@@ -10,3 +10,88 @@
 	color: #fff;
 	padding: 2px;
 }
+/* ================================
+ * WPGenie Book Block – Default
+ * ================================ */
+
+.wpgenie-book {
+	display: flex;
+	gap: 16px;
+	padding: 16px;
+	border: 1px solid #e0e0e0;
+	border-radius: 6px;
+	background-color: #fff;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+.wpgenie-book__cover {
+	flex-shrink: 0;
+	width: 120px;
+}
+
+.wpgenie-book__cover img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 4px;
+}
+
+.wpgenie-book__meta {
+	flex: 1;
+	min-width: 0;
+}
+
+.wpgenie-book__title {
+	margin: 0 0 8px;
+	font-size: 1.1em;
+	line-height: 1.4;
+}
+
+.wpgenie-book__author {
+	margin: 0 0 4px;
+	color: #555;
+	font-size: 0.95em;
+}
+
+.wpgenie-book__publisher {
+	margin: 0 0 8px;
+	color: #777;
+	font-size: 0.85em;
+}
+
+.wpgenie-book__price {
+	margin: 8px 0;
+	font-weight: bold;
+	color: #222;
+}
+
+.wpgenie-book__link a {
+	color: #2271b1;
+	text-decoration: none;
+	font-size: 0.9em;
+}
+
+.wpgenie-book__link a:hover {
+	text-decoration: underline;
+}
+
+/* ================================
+ * Responsive
+ * ================================ */
+
+@media (max-width: 480px) {
+	.wpgenie-book {
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+	}
+
+	.wpgenie-book__cover {
+		width: 150px;
+	}
+
+	.wpgenie-book__meta {
+		width: 100%;
+	}
+}

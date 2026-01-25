@@ -11,6 +11,12 @@
 	"supports": {
 		"html": false
 	},
+	"attributes": {
+		"isbn": { "type": "string", "default": "" },
+		"template": { "type": "string", "default": "default" },
+		"status": { "type": "string", "default": "idle" },
+		"errorMessage": { "type": "string", "default": "" }
+	},
 	"textdomain": "wpgenie",
 	"editorScript": "file:./index.js",
 	"editorStyle": "file:./index.css",

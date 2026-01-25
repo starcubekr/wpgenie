@@ -59,3 +59,31 @@ function create_block_wpgenie_block_init() {
 	}
 }
 add_action( 'init', 'create_block_wpgenie_block_init' );
+/**
+ * Define plugin constants
+ */
+define( 'WPGENIE_VERSION', '0.1.0' );
+define( 'WPGENIE_PATH', plugin_dir_path( __FILE__ ) );
+define( 'WPGENIE_URL', plugin_dir_url( __FILE__ ) );
+
+/**
+ * Include required files
+ */
+require_once WPGENIE_PATH . 'includes/class-wpgenie-db.php';
+require_once WPGENIE_PATH . 'includes/class-wpgenie-api.php';
+require_once WPGENIE_PATH . 'includes/class-wpgenie-rest.php';
+
+/**
+ * Plugin activation hook
+ */
+function wpgenie_activate() {
+	$db = new WPGenie_DB();
+	$db->create_table();
+}
+register_activation_hook( __FILE__, 'wpgenie_activate' );
+add_action(	'rest_api_init', array( 'WPGenie_REST', 'register_routes' ) );
+require_once WPGENIE_PATH . 'admin/class-wpgenie-admin.php';
+
+if ( is_admin() ) {
+	new WPGenie_Admin();
+}
